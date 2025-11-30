@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <title>Monopoly | Game</title>
+    </head>
+    <body>
+
+        <div id="balance">Баланс: 100 coins</div>
+        <div id="incomeDisplay">Доход: 0 coins/t</div>
+
+        <div id="game-container">
+          <div id="board-container">
+            <div id="board"></div>
+          </div>
+
+          <div id="houses-panel">
+            <div class="house-select" data-type="house1" data-price="50" data-income="5">
+              <div class="house-select-box house1">
+                <svg width="40" height="40" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" >
+                  <g stroke="#333" stroke-width="2" fill="none" >
+                    <rect x="12" y="28" width="40" height="24" fill="#fede70" stroke="#a67c00" />
+                    <polygon points="12,28 32,12 52,28" fill="#dc4545" stroke="#9b2929"/>
+                    <rect x="24" y="40" width="8" height="12" fill="#4caf50" stroke="#2c6b29"/>
+                    <rect x="40" y="40" width="8" height="12" fill="#4caf50" stroke="#2c6b29"/>
+                    <rect x="30" y="42" width="4" height="10" fill="#235823" />
+                  </g>
+                </svg>
+              </div>
+              <div class="price-tag">50 coins</div>
+            </div>
+            <div class="house-select" data-type="house2" data-price="100" data-income="10">
+              <div class="house-select-box house2">
+                  <svg width="40" height="40" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                      <g stroke="#333" stroke-width="2" fill="none" >
+                        <rect x="12" y="24" width="40" height="32" fill="#f4a261" stroke="#b75e25"/>
+                        <polygon points="12,24 32,8 52,24" fill="#dc4545" stroke="#9b2929"/>
+                        <rect x="20" y="34" width="8" height="12" fill="#4caf50" stroke="#2c6b29"/>
+                        <rect x="36" y="34" width="8" height="12" fill="#4caf50" stroke="#2c6b29"/>
+                        <rect x="28" y="48" width="8" height="8" fill="#6ab04c" stroke="#2c6b29"/>
+                      </g>
+                  </svg>
+              </div>
+              <div class="price-tag">100 coins</div>
+            </div>
+            <div class="house-select" data-type="house3" data-price="250" data-income="25">
+              <div class="house-select-box house3">
+                  <svg width="40" height="40" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                      <g stroke="#333" stroke-width="2" fill="none" >
+                        <rect x="14" y="20" width="36" height="40" fill="#e63946" stroke="#a3292c"/>
+                        <polygon points="14,20 32,6 50,20" fill="#7d1d21" stroke="#5c1416"/>
+                        <rect x="20" y="26" width="8" height="8" fill="#8cdb78" stroke="#2c6b29"/>
+                        <rect x="36" y="26" width="8" height="8" fill="#8cdb78" stroke="#2c6b29"/>
+                        <rect x="20" y="38" width="8" height="8" fill="#88c057" stroke="#2c6b29"/>
+                        <rect x="36" y="38" width="8" height="8" fill="#88c057" stroke="#2c6b29"/>
+                        <rect x="28" y="49" width="8" height="9" fill="#577d34" stroke="#2c6b29"/>
+                      </g>
+                  </svg>
+              </div>
+              <div class="price-tag">250 coins</div>
+            </div>
+            <div class="house-select" data-type="house4" data-price="500" data-income="50">
+              <div class="house-select-box house4">
+                  <svg width="40" height="40" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                      <g stroke="#333" stroke-width="2" fill="none">
+                        <rect x="10" y="18" width="44" height="42" fill="#f8bbd0" stroke="#c27ba0"/>
+                        <polygon points="10,18 32,4 54,18" fill="#e75480" stroke="#a03559"/>
+                        <rect x="20" y="26" width="12" height="12" fill="#edc5db" stroke="#933a65"/>
+                        <rect x="32" y="40" width="12" height="18" fill="#db9cb9" stroke="#8d3169"/>
+                      </g>
+                  </svg>
+              </div>
+              <div class="price-tag">500 coins</div>
+            </div>
+            <div class="house-select" data-type="house5" data-price="1500" data-income="100">
+              <div class="house-select-box house5">
+                  <svg width="40" height="40" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                      <g stroke="#333" stroke-width="2" fill="none">
+                        <rect x="12" y="12" width="40" height="48" fill="#815aaf" stroke="#4c2b82"/>
+                        <polygon points="12,12 32,2 52,12" fill="#654490" stroke="#3e2b67"/>
+                        <rect x="18" y="18" width="8" height="10" fill="#b89be7" stroke="#4f3e91"/>
+                        <rect x="38" y="18" width="8" height="10" fill="#b89be7" stroke="#4f3e91"/>
+                        <rect x="18" y="34" width="8" height="10" fill="#a084db" stroke="#483d8b"/>
+                        <rect x="38" y="34" width="8" height="10" fill="#a084db" stroke="#483d8b"/>
+                        <rect x="28" y="50" width="8" height="10" fill="#7e5ed4" stroke="#432a78"/>
+                      </g>
+                  </svg>
+              </div>
+              <div class="price-tag">1500 coins</div>
+            </div>
+            <div class="house-select" data-type="house6" data-price="5000" data-income="1000">
+              <div class="house-select-box house6">
+                  <svg width="40" height="40" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                      <g stroke="#222" stroke-width="2" fill="none">
+                        <rect x="14" y="6" width="36" height="52" fill="#a0c4ff" stroke="#4169e1"/>
+                        <rect x="20" y="12" width="8" height="40" fill="#d0e7ff" stroke="#27408b"/>
+                        <rect x="34" y="12" width="8" height="40" fill="#d0e7ff" stroke="#27408b"/>
+                        <line x1="20" y1="16" x2="40" y2="16" stroke="#accbff" stroke-width="1" />
+                        <line x1="20" y1="24" x2="40" y2="24" stroke="#accbff" stroke-width="1" />
+                        <line x1="20" y1="32" x2="40" y2="32" stroke="#accbff" stroke-width="1" />
+                        <line x1="20" y1="40" x2="40" y2="40" stroke="#accbff" stroke-width="1" />
+                        <line x1="20" y1="48" x2="40" y2="48" stroke="#accbff" stroke-width="1" />
+                      </g>
+                  </svg>
+              </div>
+              <div class="price-tag">5000 coins</div>
+            </div>
+          </div>
+        </div>
+
+        <script src="main.js"></script>
+    </body>
+</html>
